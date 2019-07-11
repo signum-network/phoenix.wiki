@@ -6,4 +6,11 @@ The deployment is almost done automatically, but a few manual steps are still ne
 
 Now Travis CI will run all Tests and Builds, but also triggers a deploy. This may take a while. Once finished a new draft should be available. Verify if _all_ attachments are available.
 
-To release the draft you should add the changelog and eventually some nice screenshots, _and_ very important, change the tag to your created one, i.e. `desktop-1.0.0-beta.9`, otherwise the autoupdater won't recognize the new release. 
+To release the draft you should edit the 
+- tag: `desktop-1.0.0-beta.9` (otherwise the autoupdater won't recognize the new release)
+- title: _Phoenix Desktop 1.0.0-beta.9_ 
+- body: changelog and eventually some nice screenshots
+
+Finally, click the __Publish release__ button
+
+
